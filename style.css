@@ -1,0 +1,710 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --azul: #07152b;
+    --azul-claro: #102b50;
+    --negro: #050914;
+    --amarillo: #ffd700;
+    --blanco: #ffffff;
+}
+
+body {
+    background: var(--negro);
+    color: var(--blanco);
+    font-family: Arial, sans-serif;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: rgba(5, 9, 20, 0.97);
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.4);
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--amarillo);
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--amarillo);
+}
+
+/* INICIO */
+
+.inicio {
+    min-height: 570px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+    background:
+        radial-gradient(ellipse at 80% 50%, rgba(255, 215, 0, 0.12), transparent 35%),
+        linear-gradient(120deg, #050914, #071a35, #102b50);
+}
+
+.inicio-contenido {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--amarillo);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.inicio h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.12;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.inicio h1 span {
+    color: var(--amarillo);
+    text-shadow: 0 0 25px rgba(255, 215, 0, 0.35);
+}
+
+.inicio p {
+    color: #c2d0e5;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 16px 28px;
+    background: var(--amarillo);
+    color: var(--negro);
+    border: 2px solid var(--amarillo);
+    border-radius: 5px;
+    font-weight: 900;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+.boton:hover {
+    background: transparent;
+    color: var(--amarillo);
+    box-shadow: 0 0 22px rgba(255, 215, 0, 0.4);
+    transform: translateY(-4px);
+}
+
+/* DECORACIÓN INICIO */
+
+.inicio-decoracion {
+    width: 300px;
+    height: 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo {
+    width: 260px;
+    height: 260px;
+    border: 2px solid rgba(255, 215, 0, 0.35);
+    border-radius: 50%;
+    box-shadow: 0 0 45px rgba(255, 215, 0, 0.12),
+                inset 0 0 45px rgba(255, 215, 0, 0.08);
+    animation: pulso 3s infinite alternate;
+}
+
+.rayo {
+    position: absolute;
+    color: var(--amarillo);
+    font-size: 190px;
+    text-shadow: 0 0 35px rgba(255, 215, 0, 0.7);
+    font-weight: bold;
+}
+
+.texto-lateral {
+    position: absolute;
+    bottom: -20px;
+    color: #8ba0bd;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+@keyframes pulso {
+    from {
+        transform: scale(0.95);
+        opacity: 0.6;
+    }
+    to {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+}
+
+/* TITULOS DE SECCIÓN */
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-seccion > span {
+    color: var(--amarillo);
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.titulo-seccion h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(25px, 4vw, 38px);
+    margin-top: 12px;
+}
+
+.titulo-seccion > p {
+    color: #aab9d0;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* PRODUCTO */
+
+.producto {
+    padding: 90px 8%;
+    background: linear-gradient(180deg, #080e1b, #0b1b34);
+}
+
+.producto-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.producto-imagen {
+    width: 360px;
+    min-height: 390px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-brillo {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    background: rgba(255, 215, 0, 0.15);
+    filter: blur(75px);
+    border-radius: 50%;
+}
+
+.producto-imagen img {
+    width: 220px;
+    max-width: 90%;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+    transition: 0.4s;
+}
+
+.producto-imagen img:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.producto-info {
+    max-width: 450px;
+}
+
+.producto-info h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 43px;
+    margin: 15px 0;
+}
+
+.producto-info h3 span {
+    color: var(--amarillo);
+}
+
+.producto-info > p {
+    color: #c2d0e5;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.caracteristicas {
+    display: grid;
+    gap: 13px;
+    margin-bottom: 28px;
+}
+
+.caracteristica {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #10213a;
+    padding: 13px;
+    border-left: 3px solid var(--amarillo);
+    border-radius: 4px;
+}
+
+.caracteristica span {
+    color: var(--amarillo);
+    font-size: 22px;
+}
+
+.caracteristica p {
+    color: white;
+}
+
+.precio {
+    border-top: 1px solid #31435d;
+    padding-top: 20px;
+    margin-bottom: 15px;
+}
+
+.precio > span {
+    color: #aab9d0;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.precio h4 {
+    color: var(--amarillo);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 32px;
+    margin-top: 8px;
+}
+
+.precio small {
+    font-size: 13px;
+}
+
+/* PEDIDO */
+
+.pedido {
+    padding: 90px 20px;
+    background: #080e1b;
+    border-top: 1px solid #263b5a;
+}
+
+form {
+    max-width: 480px;
+    margin: auto;
+    padding: 30px;
+    background: #101e34;
+    border: 1px solid #344966;
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+label {
+    display: block;
+    color: var(--amarillo);
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-top: 9px;
+    border: 1px solid #455a78;
+    border-radius: 5px;
+    background: #070e1c;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--amarillo);
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.15);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* CONFIRMACIÓN */
+
+.confirmacion {
+    max-width: 480px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #10213a;
+    border: 2px solid var(--amarillo);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.confirmacion h2 {
+    color: var(--amarillo);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.confirmacion p {
+    line-height: 1.7;
+    color: #d5e1f2;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: #050914;
+    border-top: 2px solid var(--amarillo);
+}
+
+footer p {
+    color: #aab9d0;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+footer .footer-texto {
+    color: var(--amarillo);
+    letter-spacing: 4px;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+/* CELULARES Y TABLETS */
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 18px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio {
+        padding: 85px 25px;
+        min-height: auto;
+    }
+
+    .inicio-decoracion {
+        display: none;
+    }
+
+    .producto-contenido {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .producto-imagen {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .producto-info {
+        text-align: center;
+    }
+
+    .caracteristica {
+        text-align: left;
+    }
+
+    form {
+        padding: 22px;
+    }
+}
+
+/* ANIMACIONES DE ENTRADA */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecerLateral {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Entrada de las secciones */
+header {
+    animation: aparecer 0.8s ease-out;
+}
+
+.hero {
+    animation: aparecer 1s ease-out;
+}
+
+.producto {
+    animation: aparecer 1.2s ease-out;
+}
+
+.producto-imagen {
+    animation: aparecerLateral 1.2s ease-out;
+}
+
+.formulario {
+    animation: aparecer 1.4s ease-out;
+}
+
+/* Accesibilidad: respetar la preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+    header,
+    .hero,
+    .producto,
+    .producto-imagen,
+    .formulario {
+        animation: none;
+    }
+}
+
+/* PANTALLA EXCLUSIVA DE COMPRA */
+
+#pantalla-compra {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#pantalla-compra[hidden] {
+    display: none;
+}
+
+#pantalla-compra .titulo-seccion {
+    text-align: center;
+    margin: 35px 0;
+}
+
+#pantalla-compra form {
+    width: 100%;
+    max-width: 550px;
+}
+
+#pantalla-compra > .boton {
+    align-self: flex-start;
+}
+
+#confirmacion {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#confirmacion[hidden] {
+    display: none;
+}
+
+/* TRANSICIÓN HORIZONTAL NITRO */
+
+body {
+    overflow-x: hidden;
+}
+
+#tienda,
+#pantalla-compra {
+    transition: none;
+}
+
+#tienda {
+    position: relative;
+    transform: translateX(0);
+}
+
+#pantalla-compra {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    overflow-y: auto;
+    background: linear-gradient(
+    135deg,
+    #061a46 0%,
+    #073b83 50%,
+    #06152e 100%
+);
+    transform: translateX(100%);
+    visibility: hidden;
+    z-index: 1000;
+    transition: transform 0.65s cubic-bezier(0.77, 0, 0.18, 1),
+                visibility 0s linear 0.65s;
+}
+
+#tienda.saliendo {
+    transform: translateX(-100%);
+    transition: transform 0.65s cubic-bezier(0.77, 0, 0.18, 1);
+}
+
+#pantalla-compra.entrando {
+    transform: translateX(0);
+    visibility: visible;
+    transition: transform 0.65s cubic-bezier(0.77, 0, 0.18, 1),
+                visibility 0s;
+}
+
+#pantalla-compra.saliendo {
+    transform: translateX(100%);
+    visibility: visible;
+}
+
+#tienda.volviendo {
+    transform: translateX(0);
+    transition: transform 0.65s cubic-bezier(0.77, 0, 0.18, 1);
+}
+
+/* CONFIRMACIÓN DE PEDIDO NITRO */
+
+.confirmacion {
+    text-align: center;
+    padding: 45px 20px;
+    animation: aparecerConfirmacion 0.7s ease forwards;
+}
+
+.confirmacion[hidden] {
+    display: none;
+}
+
+.check-circulo {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 30px;
+    border: 3px solid #a6ff00;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px #a6ff0070,
+                0 0 45px #a6ff0040;
+    animation: pulsoNitro 1.5s infinite;
+}
+
+
+.check-circulo span {
+    color: #a6ff00 !important;
+    font-size: 65px;
+    font-weight: 900;
+    font-family: Arial, sans-serif;
+    display: block;
+    line-height: 1;
+    text-shadow: 0 0 15px #a6ff00;
+    animation: aparecerCheck 0.5s ease;
+}
+
+.confirmacion h2 {
+    color: #a6ff00;
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #a6ff0060;
+}
+
+.confirmacion p {
+    color: white;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+@keyframes pulsoNitro {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 20px #a6ff0070;
+    }
+
+    50% {
+        transform: scale(1.08);
+        box-shadow: 0 0 40px #a6ff00;
+    }
+}
+
+@keyframes aparecerCheck {
+    from {
+        opacity: 0;
+        transform: scale(0.3) rotate(-45deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes aparecerConfirmacion {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nitro Energy | Energía sin límites</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- TIENDA -->
+    <div id="tienda">
+
+        <header>
+            <a href="#inicio" class="logo">
+                NITRO <span>ENERGY ⚡</span>
+            </a>
+
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#producto">Producto</a>
+                <a href="#" onclick="mostrarCompra(); return false;">Comprar</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- INICIO -->
+            <section id="inicio" class="inicio">
+
+                <div class="inicio-contenido">
+
+                    <span class="etiqueta">
+                        ENERGÍA • VELOCIDAD • ACTITUD
+                    </span>
+
+                    <h1>
+                        ACTIVA TU<br>
+                        <span>ENERGÍA</span>
+                    </h1>
+
+                    <p>
+                        Activa tu energía. Supera tus límites.
+                        Descubre una nueva experiencia con Nitro Energy.
+                    </p>
+
+                    <a href="#producto" class="boton">
+                        DESCUBRIR PRODUCTO ⚡
+                    </a>
+
+                </div>
+
+                <div class="inicio-decoracion">
+                    <div class="circulo"></div>
+                    <div class="texto-lateral">NITRO / 001</div>
+                    <div class="rayo">ϟ</div>
+                </div>
+
+            </section>
+
+            <!-- PRODUCTO -->
+            <section id="producto" class="producto">
+
+                <div class="titulo-seccion">
+
+                    <span>CONOCE NITRO</span>
+
+                    <h2>NUESTRO PRODUCTO</h2>
+
+                </div>
+
+                <div class="producto-contenido">
+
+                    <div class="producto-imagen">
+
+                        <div class="imagen-brillo"></div>
+
+                        <img src="./imagenes/nitro.jpg" alt="Lata Nitro Energy">
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span class="etiqueta">
+                            NITRO ORIGINAL
+                        </span>
+
+                        <h3>
+                            NITRO<br>
+                            <span>ENERGY</span>
+                        </h3>
+
+                        <p>
+                            Una bebida energética para acompañarte
+                            en tus mejores momentos.
+                        </p>
+
+                        <div class="caracteristicas">
+
+                            <div class="caracteristica">
+                                <span>⚡</span>
+                                <p>Diseño deportivo</p>
+                            </div>
+
+                            <div class="caracteristica">
+                                <span>★</span>
+                                <p>Estilo único</p>
+                            </div>
+
+                            <div class="caracteristica">
+                                <span>✓</span>
+                                <p>Presentación Zero Sugar</p>
+                            </div>
+
+                        </div>
+
+                        <div class="precio">
+
+                            <span>PRECIO</span>
+
+                            <h4>
+                                $50.00 <small>MXN</small>
+                            </h4>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="boton"
+                            onclick="mostrarCompra()">
+
+                            COMPRAR AHORA ⚡
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+
+            <a href="#inicio" class="logo">
+                NITRO <span>ENERGY ⚡</span>
+            </a>
+
+            <p>
+                © 2026 Nitro Energy | Todos los derechos reservados
+            </p>
+
+            <p class="footer-texto">
+                ENERGÍA SIN LÍMITES
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- PANTALLA DE COMPRA -->
+    <section id="pantalla-compra" class="pedido" hidden>
+
+        <button
+            type="button"
+            class="boton"
+            onclick="volverTienda()">
+
+            ← VOLVER A LA TIENDA
+
+        </button>
+
+        <div class="titulo-seccion">
+
+            <span>NO TE QUEDES SIN LA TUYA</span>
+
+            <h2>REALIZA TU PEDIDO</h2>
+
+            <p>
+                Completa tus datos para registrar tu compra ficticia.
+            </p>
+
+        </div>
+
+        <!-- FORMULARIO -->
+        <form id="formulario">
+
+            <label for="nombre">
+                Nombre completo:
+            </label>
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Escribe tu nombre"
+                required>
+
+            <label for="telefono">
+                Teléfono:
+            </label>
+
+            <input
+                type="tel"
+                id="telefono"
+                placeholder="Tu número de teléfono"
+                required>
+
+            <label for="direccion">
+                Dirección de entrega:
+            </label>
+
+            <textarea
+                id="direccion"
+                placeholder="Escribe tu dirección"
+                required></textarea>
+
+            <label for="cantidad">
+                Cantidad de latas:
+            </label>
+
+            <input
+                type="number"
+                id="cantidad"
+                min="1"
+                value="1"
+                required>
+
+            <button type="submit" class="boton">
+                CONFIRMAR PEDIDO ⚡
+            </button>
+
+        </form>
+
+        <!-- CONFIRMACIÓN -->
+        <div id="confirmacion" class="confirmacion" hidden>
+
+            <div class="check-circulo">
+                <span>✓</span>
+            </div>
+
+            <h2>¡PEDIDO CONFIRMADO!</h2>
+
+            <p id="mensaje"></p>
+
+            <button
+                type="button"
+                class="boton"
+                onclick="volverTienda()">
+
+                VOLVER A NITRO ENERGY ⚡
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
